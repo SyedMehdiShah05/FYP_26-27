@@ -1,0 +1,20 @@
+# Secrets
+.env
+
+# Models and data (large, licensed, or private)
+*.pt
+*.onnx
+data/*
+!data/README.md
+evidence/
+runs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.db
+
+# Editor / OS
+.vscode/
+.DS_Store
